@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>J. Chandru Nath — Portfolio</title>
+  <meta name="description" content="Portfolio of J. Chandru Nath: ECE Student • Embedded & IoT Enthusiast. Motivated Electronics and Communication Engineering student with hands-on experience in IoT and embedded systems. Skilled in Java, C programming, and front-end technologies. Passionate about applying theoretical knowledge to real-world hardware and software solutions. Demonstrated team management and problem-solving abilities through academic projects and internships." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#" class="brand" aria-label="Home">J. Chandru Nath</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">Toggle</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-text">
+        <h1>J. Chandru Nath</h1>
+        <p class="subtitle">ECE Student • Embedded & IoT Enthusiast</p>
+        <p class="location">📍 Sattur, Tamil Nadu, India</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#contact">Hire Me</a>
+          <a class="btn ghost" href="assets/Chandru_Resume.pdf" download>Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-card" role="img" aria-label="Decorative circuit pattern">
+        <div class="glow"></div>
+        <div class="grid"></div>
+      </div>
+    </section>
+
+    <section class="container section" id="about">
+      <h2>About</h2>
+      <p>Motivated Electronics and Communication Engineering student with hands-on experience in IoT and embedded systems. Skilled in Java, C programming, and front-end technologies. Passionate about applying theoretical knowledge to real-world hardware and software solutions. Demonstrated team management and problem-solving abilities through academic projects and internships.</p>
+      <ul class="quick-links">
+        <li>📧 <a href="mailto:asalchandru465@gmail.com">asalchandru465@gmail.com</a></li>
+        <li>📱 <a href="tel:9361965665">9361965665</a></li>
+        <li>🔗 <a href="#" aria-label="LinkedIn">chandru nath</a></li>
+      </ul>
+    </section>
+
+    <section class="container section" id="skills">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li class="chip">C (Basics)</li><li class="chip">C++ (Basics)</li><li class="chip">Python (Basics)</li><li class="chip">Java (Basics)</li><li class="chip">Front‑End (HTML/CSS/JS)</li>
+      </ul>
+    </section>
+
+    <section class="container section" id="experience">
+      <h2>Experience</h2>
+      <div class="cards">
+        
+        <article class="card">
+          <header>
+            <h3>Industrial-Based Embedded System with AI & IoT (Intern)</h3>
+            <p class="org">NSIC Technical Services Center, Chennai</p>
+          </header>
+          <ul>
+            <li>Gained practical exposure to embedded systems integration with AI and IoT.</li><li>Hands-on sessions with real-time projects and industry-grade development kits.</li>
+          </ul>
+        </article>
+        
+      </div>
+    </section>
+
+    <section class="container section" id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        
+        <article class="card">
+          <header>
+            <h3>IoT‑Based Smart Gloves for Disabled Persons</h3>
+            <p class="org">Arduino Nano, Flex Sensors, LCD, Embedded C</p>
+          </header>
+          <ul>
+            <li>Developed a wearable device that converts hand gestures into voice and text output.</li><li>Aimed at aiding communication for bedridden elder individuals.</li>
+          </ul>
+        </article>
+        
+      </div>
+    </section>
+
+    <section class="container section" id="education">
+      <h2>Education</h2>
+      
+      <div class="edu">
+        <h3>B.E., Electronics & Communication Engineering</h3>
+        <p class="org">P.S.R. Engineering College, Sivakasi</p>
+        <p class="meta">July 2022 – Apr 2026 • GPA: 8.0</p>
+      </div>
+      
+      <h3 class="mt">Certifications</h3>
+      <ul>
+        <li>Internship certificate in NSIC Chennai in the domain of Embedded Systems</li>
+      </ul>
+    </section>
+
+    <section class="container section" id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form" method="post" action="https://formspree.io/f/xyz" onsubmit="return handleSubmit(event)">
+        <div class="grid-2">
+          <label>Full Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+        </div>
+        <label>Message
+          <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+        </label>
+        <div class="actions">
+          <button class="btn primary" type="submit">Send Message</button>
+          <a class="btn ghost" href="mailto:asalchandru465@gmail.com">Email Directly</a>
+        </div>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> J. Chandru Nath. Built with HTML • CSS • JS.</p>
+    </div>
+  </footer>
+</body>
+</html>
